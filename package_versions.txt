@@ -120,7 +120,7 @@ getrandom                              0.3.3             rust-crate
 git                                    2.54.1-r0         apk                           
 git-init-template                      2.54.1-r0         apk                           
 git-perl                               2.54.1-r0         apk                           
-glib                                   2.88.4-r0         apk                           
+glib                                   2.88.4-r1         apk                           
 glslang-libs                           1.4.341.0-r0      apk                           
 graham-campbell/markdown               v16.1.0           php-composer                  
 graham-campbell/result-type            v1.2.0            php-composer                  

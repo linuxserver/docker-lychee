@@ -2,7 +2,7 @@
 
 FROM ghcr.io/sigstore/cosign/cosign:latest AS cosign-bin
 
-FROM rust:1-slim-trixie AS cpatool-build
+FROM rust:1-alpine3.24 AS cpatool-build
 
 RUN apk add --no-cache \
       curl \

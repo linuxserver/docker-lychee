@@ -5,13 +5,9 @@ FROM ghcr.io/sigstore/cosign/cosign:latest AS cosign-bin
 FROM rust:1-alpine3.24 AS cpatool-build
 
 RUN apk add --no-cache \
-      curl \
-      jq \
       make \
       perl && \
-    C2PATOOL_VERSION=$(curl -sX GET "https://api.github.com/repos/contentauth/c2pa-rs/releases" \
-    | jq -r 'first(.[] | select(.name | contains("c2patool"))).tag_name' | awk -F'v' '{print $2}') && \
-    cargo install c2patool --version "${C2PATOOL_VERSION}" --locked --root /build && \
+    cargo install c2patool --locked --root /build && \
     mkdir -p /opt/c2patool && \
     cp /build/bin/c2patool /opt/c2patool/c2patool && \
     strip /opt/c2patool/c2patool && \

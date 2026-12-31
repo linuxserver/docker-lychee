@@ -275,7 +275,7 @@ moneyphp/money                         v4.10.1           php-composer
 monolog/monolog                        3.14.0            php-composer                  
 mpg123-libs                            1.33.5-r0         apk                           
 mtdowling/jmespath.php                 2.11.0            php-composer                  
-musl                                   1.2.6-r3          apk                           
+musl                                   1.2.6-r5          apk                           
 musl-utils                             1.2.6-r3          apk                           
 myclabs/deep-copy                      1.14.0            php-composer                  
 nano                                   9.4-r0            apk                           
@@ -443,7 +443,7 @@ spirv-tools                            1.4.341.0-r0      apk
 spomky-labs/aes-key-wrap               v7.0.1            php-composer                  
 spomky-labs/cbor-php                   3.5.0             php-composer                  
 spomky-labs/pki-framework              1.7.0             php-composer                  
-sqlite-libs                            3.54.1-r1         apk                           
+sqlite-libs                            3.54.1-r2         apk                           
 sratom                                 0.6.20-r0         apk                           
 ssl_client                             1.37.0-r35        apk                           
 stable_deref_trait                     1.2.0             rust-crate                    
